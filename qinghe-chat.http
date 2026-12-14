@@ -1,0 +1,7 @@
+### DeepSeek 首次调用
+POST http://localhost:8080/chat
+Content-Type: application/json
+
+{
+  "message": "请只回复：青禾运动馆连接成功"
+}

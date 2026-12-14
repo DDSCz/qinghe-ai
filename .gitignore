@@ -1,0 +1,38 @@
+# Build output
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Maven wrapper leftovers
+.mvn/
+mvnw
+mvnw.cmd
+
+# Logs & temp
+*.log
+logs/
+*.tmp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets / env
+.env
+*.env.local
+application-local.properties
+application-local.yml
