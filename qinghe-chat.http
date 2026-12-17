@@ -1,5 +1,5 @@
 ### DeepSeek 首次调用
-POST http://localhost:8080/chat
+POST http://localhost:8088/chat
 Content-Type: application/json
 
 {
