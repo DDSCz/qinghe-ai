@@ -21,7 +21,7 @@ public class OrderServicePracticeTest {
 
 
     @Test
-    void testAccessDeiend() {
+    void testAccessDenied() {
         Order orderMock = new Order("D04", "U2", "游泳", LocalDateTime.of(2027, 3, 11, 10, 0), "已预约");
         when(orderMapper.findByOrderId("D04")).thenReturn(orderMock);
         assertThrows(OrderAccessDeniedException.class, () -> orderService.getOrderById("D04"));
